@@ -4,6 +4,7 @@
 
 - 🌦️ [Weather App](https://weatherapp-7kz9.onrender.com)
 - 🎮 [Bingo Pen & Paper](https://bingo-pen-paper.vercel.app)
+- ⚡ [Thunder Hall Duel](https://thunderhallduel.vercel.app/)
 - 🎥 [ScreenPlay](https://screenplay-q3xv.onrender.com)
 - 🃏 [Card Cricket Online](https://cardcricketonline.onrender.com/)
 - 🎬 [FilmRated](https://filmrated.onrender.com/)
